@@ -1,6 +1,5 @@
 ### ## # mysql5.6安装流程：
 1. 获取安装文件 wget ftp://mirror.switch.ch/mirror/mysql/Downloads/MySQL-5.6/mysql-5.6.40.tar.gz 
-
 2. 解压安装文件 tar -zxvf mysql-5.6.40.tar.gz
 
 3.cmake -DCMAKE_INSTALL_PREFIX=/usr/local/mysql5.6 -DMYSQL_DATADIR=/data/mysql/data -DDEFAULT_CHARSET=utf-8 -DMYSQL_UNIX_ADDR=/tmp/mysql_5.sock
